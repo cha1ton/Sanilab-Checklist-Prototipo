@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sanilab | Login</title>
+    <link rel="stylesheet" href="auth.css" />
+  </head>
+  <body>
+    <div class="background"></div>
+
+    <main class="auth-container">
+      <div class="auth-card">
+        <img src="./images/Sanilab-logo.png" alt="Sanilab Logo" class="auth-logo" />
+
+        <h1 class="auth-title"><strong>Iniciar sesión</strong></h1>
+
+        <p class="auth-description">
+          Plataforma de innovación inclusiva que impulsa soluciones sostenibles
+          con impacto social.
+        </p>
+
+        <form id="loginForm" autocomplete="off">
+          <label for="email"><strong>Correo electrónico</strong></label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="ejemplo@correo.com"
+            required
+          />
+
+          <label for="password"><strong>Contraseña</strong></label>
+          <div class="password-wrapper">
+            <input
+              type="password"
+              id="password"
+              name="password"
+              placeholder="••••••••"
+              required
+            />
+            <button
+              type="button"
+              class="toggle-password"
+              onclick="togglePassword('password', this)"
+              aria-label="Mostrar contraseña"
+            >
+              👁
+            </button>
+          </div>
+
+          <button type="submit">Ingresar</button>
+        </form>
+
+        <div class="links">
+          <a href="cambiar-password.html">¿Olvidaste tu contraseña?</a>
+          <p>¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+        </div>
+
+        <small class="security">
+          Tus datos están protegidos y no se comparten.
+        </small>
+      </div>
+    </main>
+
+    <script src="auth.js"></script>
+    <script>
+      // Aca se conecta con el backend
+      document.getElementById("loginForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        alert("Login listo (aquí conectas backend).");
+      });
+    </script>
+  </body>
+</html>
